@@ -1,0 +1,19 @@
+<el-table-column prop="patientId" label="病人ID" width="120" align="justify" />
+<el-table-column prop="patientName" label="病人名称" width="120" align="justify" />
+<el-table-column prop="accessionNumber" label="医院唯一标识号" width="150" align="justify" />
+<el-table-column prop="seriesNumber" label="系列编号" width="100" align="justify" />
+<el-table-column prop="instanceNumber" label="实例编号" width="100" align="justify" />
+<el-table-column prop="seriesDate" label="CT扫描日期" width="120" align="justify" />
+<el-table-column prop="modality" label="成像模态" width="100" align="justify" />
+<el-table-column prop="createTime" label="创建时间" width="180" align="justify" />
+<el-table-column label="操作" width="120" align="justify">
+  <template slot-scope="scope">
+    <el-button 
+      type="text" 
+      size="mini" 
+      @click="showDetail(scope.row.id)"
+    >
+      查看详情
+    </el-button>
+  </template>
+</el-table-column>

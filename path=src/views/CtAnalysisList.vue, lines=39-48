@@ -1,0 +1,10 @@
+<el-table 
+        :data="tableData" 
+        style="width: 100%; margin-top: 20px;"
+        border
+        stripe
+        :header-cell-style="{ background: '#f5f7fa', color: '#606266' }"
+        :cell-style="{ borderColor: '#ebeef5', textAlign: 'justify' }"
+        :row-class-name="tableRowClassName"
+        v-loading="loading"
+      >
